@@ -1,0 +1,65 @@
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] ========================================
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] SISTEMA DE RESPALDOS AUTOMATICO ACTIVADO
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] Carpeta de respaldos: C:\Users\laptop\Desktop\RESPALDOS_CHEPITA
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] Revisando cada minuto si es necesario respaldar...
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] Los respaldos extras se guardan por 3 dias y se eliminan solos
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] ========================================
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] NUEVA LLEGADA DETECTADA - 0:22
+[05/18/2026, 12:22:31 a. m.] [SISTEMA] Horarios calculados para hoy:
+[05/18/2026, 12:22:31 a. m.] [SISTEMA]   Apertura: 0:22
+[05/18/2026, 12:22:31 a. m.] [SISTEMA]   Medio dia: 12:30
+[05/18/2026, 12:22:31 a. m.] [SISTEMA]   Cierre: 8:22
+[05/18/2026, 12:22:31 a. m.] [BACKUP] INICIANDO RESPALDO APERTURA
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla abastecimiento: 46 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla canal: 4 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla categoria: 7 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla clientes: 73 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla compra: 83 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla consumo_interno: 45 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla estado: 3 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla inventario: 50 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla merma: 41 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla metododepago: 3 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla orden: 76 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla pago_proveedor: 50 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla perdida: 47 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla premio: 43 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla producto: 47 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla proveedores: 63 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla regalia: 49 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla stock: 46 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla trabajadores: 10 registros
+[05/18/2026, 12:22:31 a. m.] [BACKUP] Tabla usuarios_admin: 1 registros
+[05/18/2026, 12:22:31 a. m.] [EXITO] RESPALDO COMPLETADO: chepita7_APERTURA_2026-05-18_00-22-31.sql (0.09 MB, 787 registros)
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] ========================================
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] SISTEMA DE RESPALDOS AUTOMATICO ACTIVADO
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] Carpeta de respaldos: C:\Users\laptop\Desktop\RESPALDOS_CHEPITA
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] Revisando cada minuto si es necesario respaldar...
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] Respaldos extra: cada hora en punto, maximo 8 por dia
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] Respaldos extras se guardan por 3 dias y se eliminan solos
+[05/18/2026, 12:49:09 a. m.] [SISTEMA] ========================================
+[05/18/2026, 12:50:09 a. m.] [SISTEMA] NUEVO DIA - Contador de respaldos extras reiniciado
+[05/18/2026, 1:00:09 a. m.] [BACKUP] EJECUTANDO RESPALDO EXTRA (respaldo de seguridad de las 1:00)
+[05/18/2026, 1:00:09 a. m.] [BACKUP] INICIANDO RESPALDO EXTRA_2026-05-18_01-00-09
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla abastecimiento: 46 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla canal: 4 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla categoria: 7 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla clientes: 73 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla compra: 83 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla consumo_interno: 45 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla estado: 3 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla inventario: 50 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla merma: 41 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla metododepago: 3 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla orden: 76 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla pago_proveedor: 50 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla perdida: 47 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla premio: 43 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla producto: 47 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla proveedores: 63 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla regalia: 49 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla stock: 46 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla trabajadores: 10 registros
+[05/18/2026, 1:00:10 a. m.] [BACKUP] Tabla usuarios_admin: 1 registros
+[05/18/2026, 1:00:10 a. m.] [EXITO] RESPALDO COMPLETADO: chepita7_EXTRA_2026-05-18_01-00-09_2026-05-18_01-00-09.sql (0.09 MB, 787 registros)
+[05/18/2026, 1:00:10 a. m.] [BACKUP] RESPALDO EXTRA COMPLETADO. Totales hoy: 1 de 8

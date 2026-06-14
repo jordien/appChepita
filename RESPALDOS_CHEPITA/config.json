@@ -1,0 +1,24 @@
+{
+  "ultimaLlegada": "0:22",
+  "fechaUltimaLlegada": "2026-05-18",
+  "respaldosRealizados": [
+    "EXTRA"
+  ],
+  "horariosProgramados": {
+    "apertura": {
+      "hora": 0,
+      "minuto": 22
+    },
+    "medioDia": {
+      "hora": 12,
+      "minuto": 30
+    },
+    "cierre": {
+      "hora": 8,
+      "minuto": 22
+    }
+  },
+  "fechaExtras": "2026-05-18",
+  "extrasHoy": 1,
+  "ultimoRespaldoExtra": "2026-05-18T07:00:09.933Z"
+}
